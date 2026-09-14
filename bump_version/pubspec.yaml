@@ -2,7 +2,7 @@ name: bump_version
 description: A CLI tool to auto-bump the version and build number in a Flutter/Dart pubspec.yaml before each release build.
 version: 0.1.0
 homepage: https://github.com/shubhamsharma-flutter/bumpversiondependency/tree/main/bump_version
-repository: https://github.com/shubhamsharma-flutter/bumpversiondependency/tree/main/bump_version
+repository: https://github.com/shubhamsharma-flutter/bumpversiondependency
 
 environment:
   sdk: '>=3.0.0 <4.0.0'

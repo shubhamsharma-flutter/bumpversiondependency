@@ -59,6 +59,10 @@ String bumpVersionLine(String line, BumpType type) {
   return (lines: updated, newVersion: newVersion);
 }
 
+/// Converts a command-line bump name to a [BumpType].
+///
+/// Throws [ArgumentError] when [value] is not `major`, `minor`, `patch`, or
+/// `build`.
 BumpType bumpTypeFromString(String value) {
   switch (value) {
     case 'major':
@@ -70,6 +74,7 @@ BumpType bumpTypeFromString(String value) {
     case 'build':
       return BumpType.build;
     default:
-      throw ArgumentError('Unknown bump type "$value". Use: major|minor|patch|build');
+      throw ArgumentError(
+          'Unknown bump type "$value". Use: major|minor|patch|build');
   }
 }

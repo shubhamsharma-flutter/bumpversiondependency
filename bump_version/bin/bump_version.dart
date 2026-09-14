@@ -17,7 +17,9 @@ void main(List<String> arguments) {
 
   if (results['help'] as bool) {
     stdout.writeln(
-        'Usage: bump_yaml_version [major|minor|patch|build] [-f path/to/pubspec.yaml]');
+      'Usage: bump_version [major|minor|patch|build] '
+      '[-f path/to/pubspec.yaml]',
+    );
     stdout.writeln(parser.usage);
     return;
   }
