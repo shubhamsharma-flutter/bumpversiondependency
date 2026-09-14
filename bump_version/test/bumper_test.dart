@@ -1,4 +1,4 @@
-import 'package:bump_yaml_version/bump_yaml_version.dart';
+import 'package:bump_version/bump_version.dart';
 import 'package:test/test.dart';
 
 void main() {
